@@ -88,7 +88,4 @@ Finalmente, se comprobó el funcionamiento accediendo a la siguiente dirección 
 | **Maven** | `3.x` |
 
 <p>
-<a href="mailto:sebastian.alvarez@vallegrande.edu.pe">
-<img src="https://img.shields.io/badge/-Correo-D14836?style=flat&logo=gmail&logoColor=white" alt="Correo Badge">
-</a>
 </p>
